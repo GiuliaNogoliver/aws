@@ -1,0 +1,4 @@
+AWS Organizations
+
+O AWS Organizations é um serviço da que permite juntar várias contas da AWS em uma organização gerenciada centralizada. 
+Ele uni o gerenciamento, a governança e o controle de múltiplas contas à medida que as organização cresce. 
